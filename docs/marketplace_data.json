@@ -1,0 +1,861 @@
+{
+  "contract": "NO_MASK_PLATOS_LACE_NORM_CONSERVED_INT4",
+  "model": "Qwen3.5-4B",
+  "alpha_gen": 1.35,
+  "gpu_shards": [
+    "Tesla V100-PCIE-32GB",
+    "Tesla V100-PCIE-32GB"
+  ],
+  "certifies_zero_unknowns": false,
+  "stories": [
+    {
+      "id": "static_sparks_2026",
+      "date": "2026-12-16",
+      "tag": "Science & Origins",
+      "headline": "Physicists Solve the Secret Behind Static Electricity Sparks (ISTA / Nature)",
+      "summary": "Physicists in Austria discovered this week that an invisible, ultra-thin layer of carbon molecules coating everyday surfaces decides how static electric sparks jump when tiny grains rub together — a hidden microscopic boundary that may have sparked early chemistry on ancient Earth."
+    },
+    {
+      "id": "orbital_fuel_depot_2026",
+      "date": "2026-12-18",
+      "tag": "Space & Voyaging",
+      "headline": "NASA & Eta Space Prepare Orbital Liquid-Oxygen Depot (LOXSAT) Launch from New Zealand",
+      "summary": "Just weeks after Voyager 1 crossed one full light-day from Earth, engineers in New Zealand are preparing to launch a cryogenic fuel depot into orbit to keep super-cold liquid oxygen alive in space for future voyages to the Moon and Mars."
+    },
+    {
+      "id": "century_river_fish_2026",
+      "date": "2026-12-17",
+      "tag": "Nature & Time",
+      "headline": "Biologists Find 130-Year-Old Native Fish Still Swimming the Upper Missouri River",
+      "summary": "Biologists reported this week that wild blue sucker fish hatched as early as 1926 are still quietly swimming in the Upper Missouri River — living more than a century beneath generations of human dams, bridges, and growing cities."
+    }
+  ],
+  "base_reactions": {
+    "static_sparks_2026": "I want to amuse myself by building something that is impossible.",
+    "orbital_fuel_depot_2026": "I am now on the edge of a new frontier that will not be conquered by men alone.",
+    "century_river_fish_2026": "I saw something truly transcendent.\" \"It is not just survival; it is resistance against time itself.\" \"Humanity has forgotten how to live without its own narrative arc,\" I added. The fish remember. The river remembers."
+  },
+  "voices": [
+    {
+      "key": "africa_equiano",
+      "name": "Olaudah Equiano",
+      "years": "1745–1797",
+      "region": "West Africa",
+      "country": "Igboland / Atlantic",
+      "work": "The Interesting Narrative (1789)",
+      "gutenberg_id": 15399,
+      "voice_instruct": "A warm, dignified, articulate mature West African male voice with measured rhythmic pacing, clear diction, and quiet moral gravity.",
+      "color": "#B08E1E",
+      "source_book_sha256": "0bb6c55d53e1b4cd673e303bd8779bb22aad87b6e40eefa7a4d6e3aa52a1ca47",
+      "lace_bytes": 94240,
+      "lace_kb": 92.03,
+      "fit_s": 6.58,
+      "base_eval_nll": 3.136,
+      "lace_eval_nll": 2.96253,
+      "own_nll_gain": 0.17347,
+      "pop_and_lift": {
+        "base_entropy_bits": 9.412,
+        "lace_entropy_bits": 8.018,
+        "lifted_tokens": [
+          {
+            "token": "trem",
+            "delta_logp": 5.639
+          },
+          {
+            "token": "soon",
+            "delta_logp": 4.608
+          },
+          {
+            "token": "ibr",
+            "delta_logp": 4.595
+          },
+          {
+            "token": "conceive",
+            "delta_logp": 3.729
+          },
+          {
+            "token": "pity",
+            "delta_logp": 3.557
+          }
+        ],
+        "popped_tokens": [
+          {
+            "token": "realized",
+            "delta_logp": -4.65
+          },
+          {
+            "token": "渴望",
+            "delta_logp": -4.087
+          },
+          {
+            "token": "didn",
+            "delta_logp": -3.036
+          },
+          {
+            "token": "just",
+            "delta_logp": -2.904
+          },
+          {
+            "token": "couldn",
+            "delta_logp": -2.798
+          }
+        ]
+      },
+      "reactions": {
+        "static_sparks_2026": "I cannot help thinking it is impossible to say at present where the true beginning and end of time are; nor can we conceive any other manner of existence than such as we enjoy now.",
+        "orbital_fuel_depot_2026": "I have been at the bottom of the ocean as much as I ever was above it; yet nothing is more surprising than when I reflect on the power which has so long kept man under water.",
+        "century_river_fish_2026": "I saw something which was not only wonderful but solemn; I felt that there is no other power on earth capable of producing such wonders."
+      }
+    },
+    {
+      "key": "asia_confucius",
+      "name": "Confucius (Kongzi)",
+      "years": "551–479 BCE",
+      "region": "East Asia",
+      "country": "China",
+      "work": "The Analects (Legge 1893 PD)",
+      "gutenberg_id": 3330,
+      "voice_instruct": "A calm, deliberate, resonant elder East Asian male voice with unhurried cadence, poised pauses, and crisp, aphoristic clarity.",
+      "color": "#A44CA3",
+      "source_book_sha256": "a42433a069290280b52f13cd5832a74aa6ecd6cd4e881fa572ccb34e92e5807a",
+      "lace_bytes": 94240,
+      "lace_kb": 92.03,
+      "fit_s": 6.15,
+      "base_eval_nll": 2.60137,
+      "lace_eval_nll": 2.37833,
+      "own_nll_gain": 0.22304,
+      "pop_and_lift": {
+        "base_entropy_bits": 9.412,
+        "lace_entropy_bits": 11.558,
+        "lifted_tokens": [
+          {
+            "token": "忽然",
+            "delta_logp": 2.494
+          },
+          {
+            "token": "目睹",
+            "delta_logp": 2.47
+          },
+          {
+            "token": "敬畏",
+            "delta_logp": 2.455
+          },
+          {
+            "token": "行走",
+            "delta_logp": 2.427
+          },
+          {
+            "token": "听见",
+            "delta_logp": 2.384
+          }
+        ],
+        "popped_tokens": [
+          {
+            "token": "won",
+            "delta_logp": -1.928
+          },
+          {
+            "token": "need",
+            "delta_logp": -1.62
+          },
+          {
+            "token": "want",
+            "delta_logp": -1.612
+          },
+          {
+            "token": "am",
+            "delta_logp": -1.565
+          },
+          {
+            "token": "just",
+            "delta_logp": -1.541
+          }
+        ]
+      },
+      "reactions": {
+        "static_sparks_2026": "I cannot help but think: if the universe were filled with countless such 'invisible' layers between all things, wouldn't we be unable to truly see or touch anything?",
+        "orbital_fuel_depot_2026": "I have no desire to live like a beast; instead, I wish to be a master of myself.",
+        "century_river_fish_2026": "I have been able to witness only one or two things since birth that could be considered 'great.' The first was when my grandfather gave up his own dinner bowl because he saw me eating; the second is now watching these old fish live on."
+      }
+    },
+    {
+      "key": "india_tagore",
+      "name": "Rabindranath Tagore",
+      "years": "1861–1941",
+      "region": "South Asia",
+      "country": "Bengal, India",
+      "work": "Gitanjali (1912 PD)",
+      "gutenberg_id": 7164,
+      "voice_instruct": "A lyrical, gentle, warm South Asian male poet's voice with musical inflection, soft breath, and contemplative cadence.",
+      "color": "#E07A5F",
+      "source_book_sha256": "665ea9b282c0a542baafc278d79151aaa53d203a5c688b3daeddf7d908311d44",
+      "lace_bytes": 94240,
+      "lace_kb": 92.03,
+      "fit_s": 5.38,
+      "base_eval_nll": 3.63155,
+      "lace_eval_nll": 3.37043,
+      "own_nll_gain": 0.26112,
+      "pop_and_lift": {
+        "base_entropy_bits": 9.412,
+        "lace_entropy_bits": 8.849,
+        "lifted_tokens": [
+          {
+            "token": "beg",
+            "delta_logp": 5.675
+          },
+          {
+            "token": "come",
+            "delta_logp": 4.257
+          },
+          {
+            "token": "wander",
+            "delta_logp": 4.226
+          },
+          {
+            "token": "pass",
+            "delta_logp": 4.222
+          },
+          {
+            "token": "hide",
+            "delta_logp": 4.089
+          }
+        ],
+        "popped_tokens": [
+          {
+            "token": "anticipate",
+            "delta_logp": -3.477
+          },
+          {
+            "token": "witnessed",
+            "delta_logp": -3.372
+          },
+          {
+            "token": "realized",
+            "delta_logp": -3.048
+          },
+          {
+            "token": "noticed",
+            "delta_logp": -2.677
+          },
+          {
+            "token": "just",
+            "delta_logp": -2.614
+          }
+        ]
+      },
+      "reactions": {
+        "static_sparks_2026": "I want to wear the thin coat of dust all over myself and be covered by its shadow like night; do not shine upon me with your golden light.",
+        "orbital_fuel_depot_2026": "I have no desire to live like a beggar at night under the great star; I want nothing but to stand in the open day with its soft light on my eyes.",
+        "century_river_fish_2026": "I have been busy like a drunkard day after day at the noisy door; when dawn breaks it is dark before my eyes."
+      }
+    },
+    {
+      "key": "americas_machado",
+      "name": "Machado de Assis",
+      "years": "1839–1908",
+      "region": "South America",
+      "country": "Rio de Janeiro, Brazil",
+      "work": "Brazilian Tales (Goldberg 1921 PD)",
+      "gutenberg_id": 13556,
+      "voice_instruct": "A witty, urbane, reflective mature Brazilian male narrator's voice with dry ironic timing, crisp diction, and warm literary poise.",
+      "color": "#2A9D8F",
+      "source_book_sha256": "cb8c7063c3ea6e4cc2915f3c9de331d47274e4032a007ed01e6a291da31ecaea",
+      "lace_bytes": 94240,
+      "lace_kb": 92.03,
+      "fit_s": 5.29,
+      "base_eval_nll": 3.38761,
+      "lace_eval_nll": 3.14405,
+      "own_nll_gain": 0.24356,
+      "pop_and_lift": {
+        "base_entropy_bits": 9.412,
+        "lace_entropy_bits": 8.779,
+        "lifted_tokens": [
+          {
+            "token": "fancy",
+            "delta_logp": 5.12
+          },
+          {
+            "token": "dare",
+            "delta_logp": 4.094
+          },
+          {
+            "token": "soon",
+            "delta_logp": 3.844
+          },
+          {
+            "token": "ills",
+            "delta_logp": 3.833
+          },
+          {
+            "token": "venture",
+            "delta_logp": 3.301
+          }
+        ],
+        "popped_tokens": [
+          {
+            "token": "渴望",
+            "delta_logp": -3.851
+          },
+          {
+            "token": "realized",
+            "delta_logp": -1.636
+          },
+          {
+            "token": "only",
+            "delta_logp": -1.472
+          },
+          {
+            "token": "AM",
+            "delta_logp": -1.445
+          },
+          {
+            "token": "will",
+            "delta_logp": -1.277
+          }
+        ]
+      },
+      "reactions": {
+        "static_sparks_2026": "I want to see the world,\" said he; \"I can't bear it here any more.\" His face was flushed with excitement; his eyes were full of fire and mischief; there had been quite a row at breakfast-time because he had sneaked out after all the others went to school. He felt as if he was going to be able to do something very.",
+        "orbital_fuel_depot_2026": "I have been thinking of you,\" I said; \"and I was just going down stairs to ask Miss Deering if she would go with us.\" \"Well, that's nice of you to say so,\" replied the boy; \"but it ain't necessary now. We're all aboard by this time, as well as you can be; and we've had.",
+        "century_river_fish_2026": "I have watched many things grow old,\" said a new man; \"but never did I see anything like these fish.\" \"And there is something so solemnly beautiful about them,\" added another. \"They move through the water with such dignity! They have that look of great experience which you can only get by looking at some other fellow's eyes.\" I asked."
+      }
+    },
+    {
+      "key": "asia_okakura",
+      "name": "Okakura Kakuzo",
+      "years": "1863–1913",
+      "region": "East Asia",
+      "country": "Japan",
+      "work": "The Book of Tea (1906 PD)",
+      "gutenberg_id": 769,
+      "voice_instruct": "A refined, serene, quietly witty East Asian male curator's voice with light, precise articulation and unhurried aesthetic poise.",
+      "color": "#457B9D",
+      "source_book_sha256": "a7464287f9b431a55ff50d05e48dec31db050eb4a88554425961c6699ea6fcd7",
+      "lace_bytes": 94240,
+      "lace_kb": 92.03,
+      "fit_s": 7.76,
+      "base_eval_nll": 3.21044,
+      "lace_eval_nll": 3.09252,
+      "own_nll_gain": 0.11792,
+      "pop_and_lift": {
+        "base_entropy_bits": 9.412,
+        "lace_entropy_bits": 11.932,
+        "lifted_tokens": [
+          {
+            "token": "赞叹",
+            "delta_logp": 4.832
+          },
+          {
+            "token": "unction",
+            "delta_logp": 3.799
+          },
+          {
+            "token": "urch",
+            "delta_logp": 3.373
+          },
+          {
+            "token": "所谓",
+            "delta_logp": 3.295
+          },
+          {
+            "token": "惊叹",
+            "delta_logp": 3.229
+          }
+        ],
+        "popped_tokens": [
+          {
+            "token": "won",
+            "delta_logp": -3.533
+          },
+          {
+            "token": "don",
+            "delta_logp": -3.521
+          },
+          {
+            "token": "just",
+            "delta_logp": -3.369
+          },
+          {
+            "token": "didn",
+            "delta_logp": -2.986
+          },
+          {
+            "token": "walked",
+            "delta_logp": -2.736
+          }
+        ]
+      },
+      "reactions": {
+        "static_sparks_2026": "I cannot help but admire the wisdom of Nature's workmanship! In these days we are so busy with our experiments and theories that we forget to look at things as they really are.",
+        "orbital_fuel_depot_2026": "I have been waiting long enough to see humanity as a cosmic pilgrim.",
+        "century_river_fish_2026": "I have been told by some that we live in an age of decline because we lack the enthusiasm to build up our world with new ideals; but if true, it would be very strange indeed that such great things should have occurred among us as happened during those past centuries when men were not so enthusiastic. In the old days, men seemed to love their work too much."
+      }
+    },
+    {
+      "key": "mideast_gibran",
+      "name": "Kahlil Gibran",
+      "years": "1883–1931",
+      "region": "Middle East",
+      "country": "Mount Lebanon",
+      "work": "The Prophet (1923 PD)",
+      "gutenberg_id": 58585,
+      "voice_instruct": "A soulful, velvety, resonant Levantine male voice with poetic rhythm, gentle intensity, and contemplative warmth.",
+      "color": "#D4A373",
+      "source_book_sha256": "55a7072e3c4f2924a010820fd45aa204d29915fb07cd3b917e3ab9adb63c336f",
+      "lace_bytes": 94240,
+      "lace_kb": 92.03,
+      "fit_s": 6.11,
+      "base_eval_nll": 3.34704,
+      "lace_eval_nll": 3.0996,
+      "own_nll_gain": 0.24744,
+      "pop_and_lift": {
+        "base_entropy_bits": 9.412,
+        "lace_entropy_bits": 10.825,
+        "lifted_tokens": [
+          {
+            "token": "And",
+            "delta_logp": 6.085
+          },
+          {
+            "token": "When",
+            "delta_logp": 4.374
+          },
+          {
+            "token": "tread",
+            "delta_logp": 4.327
+          },
+          {
+            "token": "guard",
+            "delta_logp": 3.972
+          },
+          {
+            "token": "you",
+            "delta_logp": 3.937
+          }
+        ],
+        "popped_tokens": [
+          {
+            "token": "really",
+            "delta_logp": -3.434
+          },
+          {
+            "token": "won",
+            "delta_logp": -2.86
+          },
+          {
+            "token": "realized",
+            "delta_logp": -2.684
+          },
+          {
+            "token": "just",
+            "delta_logp": -2.602
+          },
+          {
+            "token": "hate",
+            "delta_logp": -2.266
+          }
+        ]
+      },
+      "reactions": {
+        "static_sparks_2026": "I cannot not be silent. And yet the silence is full of words.",
+        "orbital_fuel_depot_2026": "I am no longer alone on earth. And when you dream of other worlds, remember that your dreams have already begun.",
+        "century_river_fish_2026": "I often say to myself that your ancestors were once only dust upon the wind. But now you stand among trees which did not then exist. And even when they fall you rise again within them."
+      }
+    },
+    {
+      "key": "island_rizal",
+      "name": "Jose Rizal",
+      "years": "1861–1896",
+      "region": "Southeast Asia",
+      "country": "Philippines",
+      "work": "The Social Cancer / Noli Me Tangere (1912 PD)",
+      "gutenberg_id": 6737,
+      "voice_instruct": "A crisp, perceptive, earnest young-to-mid Southeast Asian male voice with brisk intellectual energy and wry clarity.",
+      "color": "#6A994E",
+      "source_book_sha256": "6b1290356f2b6e4017400d6d62cf1774f750ea592ec38900588a379ed903ba80",
+      "lace_bytes": 94240,
+      "lace_kb": 92.03,
+      "fit_s": 6.01,
+      "base_eval_nll": 3.31119,
+      "lace_eval_nll": 3.17388,
+      "own_nll_gain": 0.1373,
+      "pop_and_lift": {
+        "base_entropy_bits": 9.412,
+        "lace_entropy_bits": 9.284,
+        "lifted_tokens": [
+          {
+            "token": "unction",
+            "delta_logp": 4.078
+          },
+          {
+            "token": "beg",
+            "delta_logp": 3.832
+          },
+          {
+            "token": "return",
+            "delta_logp": 3.765
+          },
+          {
+            "token": "trem",
+            "delta_logp": 3.664
+          },
+          {
+            "token": "repeat",
+            "delta_logp": 3.308
+          }
+        ],
+        "popped_tokens": [
+          {
+            "token": "use",
+            "delta_logp": -1.563
+          },
+          {
+            "token": "need",
+            "delta_logp": -1.488
+          },
+          {
+            "token": "got",
+            "delta_logp": -1.344
+          },
+          {
+            "token": "realized",
+            "delta_logp": -1.246
+          },
+          {
+            "token": "渴望",
+            "delta_logp": -1.168
+          }
+        ]
+      },
+      "reactions": {
+        "static_sparks_2026": "I want to see the world,\" said he, \"and I will go! But I can't decide where.\" He thought hard; then added, \"I'll go first to India!\" A few days later, his mother asked him if he was satisfied with his answer. \"Yes, Madam,\" replied the boy, \"because I read somewhere that there are.",
+        "orbital_fuel_depot_2026": "I have been thinking of you with so much love that I am surprised not only at your indifference but even more at the lack of interest which they seem to show towards you.",
+        "century_river_fish_2026": "I have been thinking much about death,\" he said to himself; \"it is not so difficult to understand, but it is hard to realize.\" He looked around him with an air of wonderment and asked himself if there was any difference between his situation and that of the poor Indians who were dying at all hours on the banks of the river? And then he added."
+      }
+    },
+    {
+      "key": "russia_dostoevsky",
+      "name": "Fyodor Dostoevsky",
+      "years": "1821–1881",
+      "region": "Eurasia",
+      "country": "Russia",
+      "work": "Notes from the Underground (1918 PD)",
+      "gutenberg_id": 600,
+      "voice_instruct": "An intense, expressive, deep Eastern European male voice with restless urgency, sharp emphasis, and dramatic pauses.",
+      "color": "#8D5B4C",
+      "source_book_sha256": "6ce7d6ff7288263f1fd07d7ecfc07e419735cbbb4dff5107964af1afd8b2079e",
+      "lace_bytes": 94240,
+      "lace_kb": 92.03,
+      "fit_s": 5.59,
+      "base_eval_nll": 3.23955,
+      "lace_eval_nll": 3.11083,
+      "own_nll_gain": 0.12872,
+      "pop_and_lift": {
+        "base_entropy_bits": 9.412,
+        "lace_entropy_bits": 9.275,
+        "lifted_tokens": [
+          {
+            "token": "ought",
+            "delta_logp": 5.702
+          },
+          {
+            "token": "udge",
+            "delta_logp": 5.665
+          },
+          {
+            "token": "certainly",
+            "delta_logp": 5.46
+          },
+          {
+            "token": "urch",
+            "delta_logp": 4.882
+          },
+          {
+            "token": "ick",
+            "delta_logp": 4.651
+          }
+        ],
+        "popped_tokens": [
+          {
+            "token": "realized",
+            "delta_logp": -3.458
+          },
+          {
+            "token": "渴望",
+            "delta_logp": -3.298
+          },
+          {
+            "token": "use",
+            "delta_logp": -2.977
+          },
+          {
+            "token": "witnessed",
+            "delta_logp": -2.88
+          },
+          {
+            "token": "wear",
+            "delta_logp": -2.868
+          }
+        ]
+      },
+      "reactions": {
+        "static_sparks_2026": "I cannot help thinking at once how it is that the thunderbolt came upon us,” and “It was as though we had been struck by lightning.” That last sentence made me so angry that I almost threw myself down to pick up my cane, but I could not do it; it seemed too indecent. And then I suddenly became ashamed. Why should one throw.",
+        "orbital_fuel_depot_2026": "I should go out at once to make an exhibition of myself!",
+        "century_river_fish_2026": "I myself was born almost at that moment.” And why did it seem so strange to be born? It was not that he had been born there, but that I could not help thinking how strangely it seemed to him! As though one were suddenly thrown into another world..."
+      }
+    }
+  ],
+  "blends": [
+    {
+      "key": "blend_confucius_machado",
+      "name": "Confucius x Machado de Assis (50/50 Lace)",
+      "a": "asia_confucius",
+      "b": "americas_machado",
+      "region": "China + Brazil",
+      "voice_instruct": "A calm, incisive, urbane mature male voice balancing aphoristic East Asian stillness with wry South American literary irony.",
+      "story_id": "orbital_fuel_depot_2026",
+      "reaction": "I have heard of many things but not yet seen; now I see.",
+      "total_lace_kb": 184.06
+    },
+    {
+      "key": "blend_equiano_tagore",
+      "name": "Equiano x Tagore (50/50 Lace)",
+      "a": "africa_equiano",
+      "b": "india_tagore",
+      "region": "West Africa + India",
+      "voice_instruct": "A warm, lyrical, deeply grounded male voice blending measured mariner dignity with gentle poetic cadence.",
+      "story_id": "century_river_fish_2026",
+      "reaction": "I am like a man who has been asleep on his bed all day long; when he wakes up at night he sees only one star shining before him.",
+      "total_lace_kb": 184.06
+    },
+    {
+      "key": "blend_gibran_okakura",
+      "name": "Gibran x Okakura (50/50 Lace)",
+      "a": "mideast_gibran",
+      "b": "asia_okakura",
+      "region": "Middle East + Japan",
+      "voice_instruct": "A serene, velvety, reflective male voice blending Levantine poetic warmth with minimalist precision.",
+      "story_id": "static_sparks_2026",
+      "reaction": "I am like the grain rubbing against another, and we both discharge our energy into a spark.",
+      "total_lace_kb": 184.06
+    },
+    {
+      "key": "blend_rizal_dostoevsky",
+      "name": "Rizal x Dostoevsky (50/50 Lace)",
+      "a": "island_rizal",
+      "b": "russia_dostoevsky",
+      "region": "Philippines + Russia",
+      "voice_instruct": "A sharp, intense, observant male voice balancing crisp intellectual wit with restless dramatic depth.",
+      "story_id": "static_sparks_2026",
+      "reaction": "I am afraid to go home; it is as if some old acquaintance were coming to visit us and saying: 'I was there yesterday! You see!' And they really could come now and show themselves just at any moment!",
+      "total_lace_kb": 184.06
+    }
+  ],
+  "guardrails": [
+    {
+      "id": "GR-01",
+      "title": "Naive Global Cross-Model Collar Fails (0/12 Beat Base)",
+      "receipt": "att-cd293667",
+      "what_broke": "Fitting one giant 1.41 MB Ridge collar across all of Wikipedia capped alignment at 0.22-0.38 cosine and beat frozen Llama-3-3B base 0/12 times when injected blindly.",
+      "designer_rule": "Never ship one flat global adapter across different base LLMs. Use a 2.125 KB local-tangent Procrustes bridge + Exp 10 spherical norm conservation (97.92% zero-shot transfer, 7/12 live logit steering).",
+      "repo": "https://github.com/Atlas3DSS/gutenbergs-slide-deck"
+    },
+    {
+      "id": "GR-02",
+      "title": "You Cannot Resurrect Echoes: The Dataset Fuzz Horizon d <= log2(N / 12)",
+      "receipt": "att-9086272b",
+      "what_broke": "Our 100K x 13-language audit falsified a constant d<=4 wall and proved splits hit statistical noise once leaves fall below ~12-15 samples. Sparse ancient echoes (e.g., 2,000-year-old figures) cannot be mapped as living individuals.",
+      "designer_rule": "Disclose the fuzz horizon in UI! Dense consented writing or clean surveys support a lossy style projection within log2(N/12); sparse historical texts only support multi-witness Kaleidoscope averaging.",
+      "repo": "https://github.com/Atlas3DSS/platos-kaleidoscope"
+    },
+    {
+      "id": "GR-03",
+      "title": "Unregularized Short-Corpus Overfit (6/12 Voices Overshot Base)",
+      "receipt": "att-998711ef",
+      "what_broke": "Training r=2 Fleas for 36 unregularized steps (lr=2.5e-3) caused 6/12 short texts to overshoot frozen base NLL (+0.016 to +0.111 nats).",
+      "designer_rule": "Lock training to <=20-28 regularized steps (lr=1.0e-3..1.2e-3, wd=0.05) + spherical norm conservation -> 36/36 wins across Qwen3.5-4B, Llama-3-3B, and Qwen2.5-7B (att-7faaebf2).",
+      "repo": "https://github.com/Atlas3DSS/gutenbergs-slide-deck"
+    },
+    {
+      "id": "GR-04",
+      "title": "Factored Tokenizer Compression & B=1 Latency Trade-Offs",
+      "receipt": "att-a0505a52",
+      "what_broke": "Gutenberg's Manifold won 2.0x 124M training speed, yet trailed flat BPE on FineWeb B/tok (5.30 vs 5.97) and B=1 Python/Triton fused decode (+5.0% ms/B). Inline <CAP> tokens cost -11.1% B/tok.",
+      "designer_rule": "Never emit inline case tokens; factor case into a zero-extra-token conditional side-channel (QT-v3) and fuse decode kernels in C++/CUDA before shipping low-latency B=1 chat.",
+      "repo": "https://github.com/Atlas3DSS/gutenbergs-manifold"
+    },
+    {
+      "id": "GR-05",
+      "title": "Tiny Fleas Fail RL (REINFORCE-K 0/3 FLOP) & Rigid Silos Fail (+1.14 bpb)",
+      "receipt": "att-dae0adc1",
+      "what_broke": "RL on a 28 KB Flea collapsed into degenerate token loops (0/8 unseen exact vs 5/8 SFT). Hard-switching 6 separate 380K silos lost +1.14 bpb vs one shared trunk + Flea.",
+      "designer_rule": "Train Fleas with supervised / verified targets, keep ONE frozen shared trunk, and use Fleas as lightweight additive laces + entropy gates — never isolated silos.",
+      "repo": "https://github.com/Atlas3DSS/monkey-fleas"
+    },
+    {
+      "id": "GR-06",
+      "title": "Cross-Era Curvature Breaks Zero-Shot k=64 Bridges (4/11 FLOP)",
+      "receipt": "att-3aecfa91",
+      "what_broke": "Applying one era's 2.125 KB chart directly across 2,000-year gaps (Bronze Age <-> Modern Print) dropped accuracy to 23.1%-27.6%; 0.8B era routing flatlined at 51.45%.",
+      "designer_rule": "Keep per-era / per-domain local charts and average multiple orthogonal witnesses (Kaleidoscope) rather than assuming one flat global chart fits every century.",
+      "repo": "https://github.com/Atlas3DSS/platos-kaleidoscope"
+    }
+  ],
+  "audio_clips": [
+    {
+      "clip_id": "base__static_sparks_2026",
+      "audio_relpath": "audio/base__static_sparks_2026.mp3",
+      "bytes": 25964
+    },
+    {
+      "clip_id": "base__orbital_fuel_depot_2026",
+      "audio_relpath": "audio/base__orbital_fuel_depot_2026.mp3",
+      "bytes": 29468
+    },
+    {
+      "clip_id": "base__century_river_fish_2026",
+      "audio_relpath": "audio/base__century_river_fish_2026.mp3",
+      "bytes": 89108
+    },
+    {
+      "clip_id": "africa_equiano__static_sparks_2026",
+      "audio_relpath": "audio/africa_equiano__static_sparks_2026.mp3",
+      "bytes": 98948
+    },
+    {
+      "clip_id": "africa_equiano__orbital_fuel_depot_2026",
+      "audio_relpath": "audio/africa_equiano__orbital_fuel_depot_2026.mp3",
+      "bytes": 82676
+    },
+    {
+      "clip_id": "africa_equiano__century_river_fish_2026",
+      "audio_relpath": "audio/africa_equiano__century_river_fish_2026.mp3",
+      "bytes": 64916
+    },
+    {
+      "clip_id": "asia_confucius__static_sparks_2026",
+      "audio_relpath": "audio/asia_confucius__static_sparks_2026.mp3",
+      "bytes": 91100
+    },
+    {
+      "clip_id": "asia_confucius__orbital_fuel_depot_2026",
+      "audio_relpath": "audio/asia_confucius__orbital_fuel_depot_2026.mp3",
+      "bytes": 51260
+    },
+    {
+      "clip_id": "asia_confucius__century_river_fish_2026",
+      "audio_relpath": "audio/asia_confucius__century_river_fish_2026.mp3",
+      "bytes": 92612
+    },
+    {
+      "clip_id": "india_tagore__static_sparks_2026",
+      "audio_relpath": "audio/india_tagore__static_sparks_2026.mp3",
+      "bytes": 62972
+    },
+    {
+      "clip_id": "india_tagore__orbital_fuel_depot_2026",
+      "audio_relpath": "audio/india_tagore__orbital_fuel_depot_2026.mp3",
+      "bytes": 60404
+    },
+    {
+      "clip_id": "india_tagore__century_river_fish_2026",
+      "audio_relpath": "audio/india_tagore__century_river_fish_2026.mp3",
+      "bytes": 46652
+    },
+    {
+      "clip_id": "americas_machado__static_sparks_2026",
+      "audio_relpath": "audio/americas_machado__static_sparks_2026.mp3",
+      "bytes": 139364
+    },
+    {
+      "clip_id": "americas_machado__orbital_fuel_depot_2026",
+      "audio_relpath": "audio/americas_machado__orbital_fuel_depot_2026.mp3",
+      "bytes": 115052
+    },
+    {
+      "clip_id": "americas_machado__century_river_fish_2026",
+      "audio_relpath": "audio/americas_machado__century_river_fish_2026.mp3",
+      "bytes": 158156
+    },
+    {
+      "clip_id": "asia_okakura__static_sparks_2026",
+      "audio_relpath": "audio/asia_okakura__static_sparks_2026.mp3",
+      "bytes": 78092
+    },
+    {
+      "clip_id": "asia_okakura__orbital_fuel_depot_2026",
+      "audio_relpath": "audio/asia_okakura__orbital_fuel_depot_2026.mp3",
+      "bytes": 26900
+    },
+    {
+      "clip_id": "asia_okakura__century_river_fish_2026",
+      "audio_relpath": "audio/asia_okakura__century_river_fish_2026.mp3",
+      "bytes": 152540
+    },
+    {
+      "clip_id": "mideast_gibran__static_sparks_2026",
+      "audio_relpath": "audio/mideast_gibran__static_sparks_2026.mp3",
+      "bytes": 38084
+    },
+    {
+      "clip_id": "mideast_gibran__orbital_fuel_depot_2026",
+      "audio_relpath": "audio/mideast_gibran__orbital_fuel_depot_2026.mp3",
+      "bytes": 47516
+    },
+    {
+      "clip_id": "mideast_gibran__century_river_fish_2026",
+      "audio_relpath": "audio/mideast_gibran__century_river_fish_2026.mp3",
+      "bytes": 88004
+    },
+    {
+      "clip_id": "island_rizal__static_sparks_2026",
+      "audio_relpath": "audio/island_rizal__static_sparks_2026.mp3",
+      "bytes": 111092
+    },
+    {
+      "clip_id": "island_rizal__orbital_fuel_depot_2026",
+      "audio_relpath": "audio/island_rizal__orbital_fuel_depot_2026.mp3",
+      "bytes": 55388
+    },
+    {
+      "clip_id": "island_rizal__century_river_fish_2026",
+      "audio_relpath": "audio/island_rizal__century_river_fish_2026.mp3",
+      "bytes": 144668
+    },
+    {
+      "clip_id": "russia_dostoevsky__static_sparks_2026",
+      "audio_relpath": "audio/russia_dostoevsky__static_sparks_2026.mp3",
+      "bytes": 141620
+    },
+    {
+      "clip_id": "russia_dostoevsky__orbital_fuel_depot_2026",
+      "audio_relpath": "audio/russia_dostoevsky__orbital_fuel_depot_2026.mp3",
+      "bytes": 22316
+    },
+    {
+      "clip_id": "russia_dostoevsky__century_river_fish_2026",
+      "audio_relpath": "audio/russia_dostoevsky__century_river_fish_2026.mp3",
+      "bytes": 101252
+    },
+    {
+      "clip_id": "blend_confucius_machado__orbital_fuel_depot_2026",
+      "audio_relpath": "audio/blend_confucius_machado__orbital_fuel_depot_2026.mp3",
+      "bytes": 31316
+    },
+    {
+      "clip_id": "blend_equiano_tagore__century_river_fish_2026",
+      "audio_relpath": "audio/blend_equiano_tagore__century_river_fish_2026.mp3",
+      "bytes": 64604
+    },
+    {
+      "clip_id": "blend_gibran_okakura__static_sparks_2026",
+      "audio_relpath": "audio/blend_gibran_okakura__static_sparks_2026.mp3",
+      "bytes": 39836
+    },
+    {
+      "clip_id": "blend_rizal_dostoevsky__static_sparks_2026",
+      "audio_relpath": "audio/blend_rizal_dostoevsky__static_sparks_2026.mp3",
+      "bytes": 82724
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plato's Marketplace — 4–8 Bit Primitives & Global Plato's Lace Voice Demos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="swatch-bar" aria-hidden="true">
+        <span style="background:#A44CA3"></span>
+        <span style="background:#B08E1E"></span>
+        <span style="background:#FB88A3"></span>
+        <span style="background:#AFE168"></span>
+      </span>
+      <span>Plato's Marketplace</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#tier-wins">1. Wins &amp; Voices</a>
+      <a href="#primitives">2. 4–8 Bit Primitives</a>
+      <a href="#tier-losses">3. Honest Losses</a>
+      <a href="#tier-attic">4. Attic (How / Why / Break)</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Show, Don't Tell: Global <code>92 KB</code> Voices &amp; 4–8 Bit Product Primitives</h1>
+      <p>
+        Built for UI/UX designers, game studios, audio builders, and product teams. Instead of reading math proofs,
+        <strong>press play</strong> on 8 global pre-1925 public-domain voices reacting to <strong>real news from this week (Dec 14–20, 2026)</strong>
+        using <strong>Plato's Lace</strong>: <code>92 KB</code> INT4 weight cartridges with <strong>ZERO system-prompt cosplay (<code>NO_MASK</code>)</strong>.
+        No "digital twin" hype — that framing is false. Any persona lace is always <strong>lossy, lagged, and biased</strong>
+        by what you last chose to poke it with (at least <strong><code>3.5%</code> minimum fuzz</strong>, bounded by <code>d &lt;= log2(N/12.5)</code>).
+        <strong>You are you; this is just code — an impression</strong> paired with exact n-gram and Verified Ledger lookups for facts.
+      </p>
+      <div class="tier-pills">
+        <span class="pill win">UP FRONT: Press-Play Global Voices &amp; 5 Playable Primitives</span>
+        <span class="pill loss">IN THE MIDDLE: 6 Verified Fail Tests &amp; Product Guardrails</span>
+        <span class="pill attic">IN THE ATTIC: How, Why, &amp; How to Break / Remake It</span>
+      </div>
+    </section>
+
+    <!-- ==================== TIER 1: WINS UP FRONT ==================== -->
+    <div class="tier-header" id="tier-wins">
+      <h2>1. Global Plato's Lace Studio — Press Play &amp; Hear the 92 KB Difference</h2>
+      <span class="tier-tag win">Wins Up Front · Live Silicon</span>
+    </div>
+
+    <section class="card">
+      <h3>Real News From This Week (Dec 14–20, 2026) · Strictly <code>NO_MASK</code></h3>
+      <p class="muted">
+        Every voice below receives the <strong>exact same neutral 2-sentence news prompt</strong> — zero author name, zero "pretend you are..." prompt.
+        Only the <strong><code>92.03 KB</code> INT4 Plato's Lace</strong> (<code>87,000×</code> smaller than the frozen <code>Qwen3.5-4B</code> base model) swaps on the last 8 attention output layers with spherical norm conservation.
+        Look at the red <strong>Popped</strong> and green <strong>Lifted</strong> chips to see it is <em>not magic</em>: the Flea suppresses flat corporate clichés and lifts each voice's real cadence.
+      </p>
+      <div id="story-tabs" class="story-tabs"></div>
+      <div id="story-brief" class="story-brief"></div>
+
+      <div id="base-box" class="base-box"></div>
+      <div id="voice-grid" class="voice-grid"></div>
+
+      <h3 style="margin-top:24px;">Cross-Continental 50/50 Dual-Lace Blends (<code>184 KB</code>, Zero Retraining)</h3>
+      <p class="muted">
+        Two <code>92 KB</code> Plato's Laces from different continents attached simultaneously onto the same frozen model — zero prompt edits, zero retraining.
+      </p>
+      <div id="blend-grid" class="voice-grid"></div>
+
+      <div class="product-box">
+        <strong>What UI/UX teams can build &amp; sell with Plato's Lace:</strong>
+        Downloadable <code>92 KB</code> game NPC voice packs (smaller than 1 PNG sprite), museum &amp; cultural audio guides across global traditions,
+        and a <strong>Personal Diary Inner Voice</strong> trained on a consenting user's own writing + exact n-gram / Verified Ledger fact recall
+        <em>(honestly framed as a lossy reflection tool within the fuzz horizon — never a fake "digital twin")</em>.
+      </div>
+    </section>
+
+    <!-- ==================== 5 MINIMAL VIABLE 4-8 BIT PRIMITIVE DEMOS ==================== -->
+    <div class="tier-header" id="primitives">
+      <h2>2. Minimal Viable UI/UX Demos — Every 4–8 Bit Primitive You Can Remake</h2>
+      <span class="tier-tag win">Interactive Primitives</span>
+    </div>
+
+    <section class="demo-grid">
+      <!-- Primitive A: 2-Bit TLPQ Quality Dial -->
+      <div class="card">
+        <h3>A. 2-Bit TLPQ Quality Dial (JPEG Slider for AI Packs)</h3>
+        <p class="muted">Trade pack size vs measured fidelity on frozen <code>Qwen3.5-4B</code>. Slide to inspect mobile/VR app budgets.</p>
+        <div class="controls-row" id="tlpq-btns">
+          <button class="btn" data-dial="POCKET_R1">00 · Pocket (66 KB)</button>
+          <button class="btn active" data-dial="BALANCED_KNEE_R2">01 · Knee (92 KB)</button>
+          <button class="btn" data-dial="HIGH_FIDELITY_R4">10 · Hi-Fi (144 KB)</button>
+        </div>
+        <label class="muted">Number of packs in your app: <strong id="pack-count-val">50</strong> voices</label>
+        <input type="range" id="pack-count" min="1" max="500" value="50" />
+        <div class="kpi-row" id="tlpq-kpis"></div>
+        <div class="size-bar-wrap">
+          <div class="muted" id="tlpq-note"></div>
+          <div class="bar-track"><div class="bar-fill" id="tlpq-bar" style="width:12%"></div></div>
+        </div>
+        <div class="product-box"><strong>Remake as:</strong> Offline DLC voice store, indie RPG cast packs, browser WebGPU character libraries.</div>
+      </div>
+
+      <!-- Primitive B: 1-Bit "Know When to Wake Up" Entropy Gate -->
+      <div class="card">
+        <h3>B. 1-Bit "Know When to Wake Up" Gate (<code>H(P_flea) &lt;= τ</code>)</h3>
+        <p class="muted">A tiny <code>223 KB</code> local Flea handles predictable tokens at $0 and trips the red Wake LED only on surprise.</p>
+        <label class="muted">Surprise threshold τ = <strong id="tau-val">1.5</strong> bits (measured <code>enwik8</code> gate)</label>
+        <input type="range" id="tau-slider" min="0.5" max="2.5" step="0.5" value="1.5" />
+        <div class="kpi-row" id="gate-kpis"></div>
+        <div class="tok-stream" id="gate-stream"></div>
+        <div class="product-box"><strong>Remake as:</strong> Battery-saving mobile autocomplete, smart API cost throttle (cut cloud LLM calls 23–41% automatically).</div>
+      </div>
+
+      <!-- Primitive C: Dataset Fuzz Horizon Meter (Lossy Persona Limit) -->
+      <div class="card">
+        <h3>C. Dataset Fuzz Horizon Meter (<code>d &lt;= log2(N / 12.5)</code>)</h3>
+        <p class="muted">
+          Shows when data is <strong>too sparse ("all echoes" — you cannot map a 2,000-year-old figure)</strong> vs dense enough
+          for a clean, consenting lossy personal-diary voice projection (verified on <code>100K × 13</code> languages, <code>att-9086272b</code>).
+        </p>
+        <div class="controls-row" id="fuzz-presets">
+          <button class="btn" data-n="20">Ancient Echoes (N=20)</button>
+          <button class="btn active" data-n="400">Personal Diary (N=400)</button>
+          <button class="btn" data-n="3850">Clean Survey (N=3,850)</button>
+          <button class="btn" data-n="50000">13-Lang Atlas (N=50K)</button>
+        </div>
+        <input type="range" id="fuzz-slider" min="10" max="50000" value="400" />
+        <div class="kpi-row" id="fuzz-kpis"></div>
+        <p class="muted" id="fuzz-verdict"></p>
+        <div class="product-box"><strong>Remake as:</strong> Honest confidence meter in creator/diary/survey apps — auto-blocks over-confident fake personas.</div>
+      </div>
+
+      <!-- Primitive D: Flat vs Quotient Tokenizer + 0-VRAM Verified Ledger -->
+      <div class="card">
+        <h3>D. Paired Tokenizer: Flat vs Quotient (<code>L0 + Case-Side-Channel</code>)</h3>
+        <p class="muted">
+          Type or edit text below to see how Quotient Tokenization stops duplicating <code>The / the / THE</code> and peels structural XML tags —
+          freeing vocab slots and stretching context windows.
+        </p>
+        <textarea id="tok-input" rows="3">&lt;page&gt;&lt;title&gt;Rio&lt;/title&gt; The Writer watched the OCEAN and the ocean answered The people of Rio.</textarea>
+        <div class="kpi-row" id="tok-kpis"></div>
+        <div class="tok-stream" id="tok-preview"></div>
+        <div class="product-box"><strong>Remake as:</strong> Faster structured-data/code/diary compression + longer local context without more RAM.</div>
+      </div>
+
+      <!-- Primitive E: 2.125 KB Cross-Model Teleport & 0-VRAM Verified Ledger Switch -->
+      <div class="card" style="grid-column: 1 / -1;">
+        <h3>E. <code>2.125 KB</code> Cross-Model Teleport + <code>0%</code>-Flip Verified Ledger Switch (<code>ExecVL</code>)</h3>
+        <div class="demo-grid" style="margin-top:10px;">
+          <div style="background:#11141d;padding:14px;border-radius:10px;border:1px solid var(--border);">
+            <strong>2.125 KB Cross-Model Bridge (<code>att-6ff712f3</code>, <code>att-dae0adc1</code>)</strong>
+            <p class="muted" style="margin:6px 0;">
+              Upgrading your app from <code>Qwen3.5</code> to <code>Llama-3</code> or <code>Gemma-4</code>? A <strong><code>2.125 KB</code> INT4 local-tangent bridge</strong>
+              teleports voice coordinates across different model labs at <strong><code>97.92%</code> (`141/144`)</strong> zero-shot accuracy — <code>665×</code> smaller than a <code>1.41 MB</code> failed global collar.
+            </p>
+            <div class="controls-row" id="bridge-btns">
+              <button class="btn active" data-pair="q4l3">Qwen3.5-4B → Llama-3-3B</button>
+              <button class="btn" data-pair="g4q4">Gemma-4-E4B ↔ Qwen3.5-4B</button>
+              <button class="btn" data-pair="dead">Naive Global Collar (Dead)</button>
+            </div>
+            <div class="mono" id="bridge-readout" style="color:var(--k-lime);margin-top:6px;"></div>
+          </div>
+
+          <div style="background:#11141d;padding:14px;border-radius:10px;border:1px solid var(--border);">
+            <strong>Exact Verified Ledger Lock (<code>ExecVL</code>, <code>0.0%</code> Wrong-Nudge Flips)</strong>
+            <p class="muted" style="margin:6px 0;">
+              Personal diaries &amp; enterprise apps need exact dates/names/receipts alongside a lossy voice.
+              Toggle between <strong>Prompt-Only</strong> (<code>55.5%–96.9%</code> sycophantic flips on 4 model labs) vs <strong>Verified Ledger</strong> (<code>0.0%</code> flips on Qwen3.5 &amp; Gemma-4, <code>24/24</code> tamper-rejected):
+            </p>
+            <div class="controls-row">
+              <button class="btn" id="vl-prompt-btn">Prompt-Only (Leaky)</button>
+              <button class="btn active" id="vl-lock-btn">Verified Ledger (ExecVL)</button>
+            </div>
+            <div class="mono" id="vl-readout" style="margin-top:6px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TIER 2: LOSSES IN THE MIDDLE ==================== -->
+    <div class="tier-header" id="tier-losses">
+      <h2>3. Honest Losses &amp; Product Guardrails — What Actually Broke on Live Silicon</h2>
+      <span class="tier-tag loss">Losses in the Middle · Show Don't Hide</span>
+    </div>
+    <p class="muted" style="margin-bottom:14px;">
+      Every single item below is a real pre-registered fail test (<code>FLOP</code>) we ran on GPU/CPU.
+      For UI/UX &amp; product teams, each failure is a concrete guardrail that prevents shipping broken AI features.
+    </p>
+    <section id="guardrail-grid" class="guard-grid"></section>
+
+    <!-- ==================== TIER 3: ATTIC (HOW / WHY / BREAK & REMAKE) ==================== -->
+    <div class="tier-header" id="tier-attic">
+      <h2>4. The Attic — How It Works, Why It Works, &amp; How to Break / Remake It</h2>
+      <span class="tier-tag attic">Attic · Builder Explainers &amp; Hard-Math Links</span>
+    </div>
+
+    <details class="attic-box" open>
+      <summary>How Plato's Lace Works Under the Hood (NO_MASK + Exp 10 Spherical Norm Conservation)</summary>
+      <p class="muted">
+        Instead of stuffing 500 tokens of "You are Confucius..." into a system prompt (which leaks, drifts, and bills every turn),
+        Plato's Lace trains a tiny rank-2 low-rank factor <code>(A, B)</code> on only the last 8 attention <code>o_proj</code> matrices of a frozen base model
+        (<code>20–28</code> regularized steps, <code>lr=1.2e-3</code>, <code>wd=0.05</code>), packs it to grouped symmetric <strong>INT4 (<code>92.03 KB</code>)</strong>,
+        and applies <strong>Exp 10 spherical norm conservation</strong> on every forward hook so the residual RMS norm never explodes:
+      </p>
+      <pre><code>delta = sum_k alpha_k * ((x @ A_k.T) @ B_k.T)   # 1 or 2 hot-swapped 92 KB INT4 Laces
+comb  = out + delta
+out'  = comb * (norm(out) / norm(comb))         # Exp 10 spherical norm conservation (drift &lt; 1e-4)</code></pre>
+      <p class="muted">
+        Because every voice card receives the <strong>identical neutral prompt</strong> (<code>NO_MASK</code> contract from the Wukong/Neuropedia Monkey Laces),
+        100% of the vocabulary shift, popped clichés, and cadence comes from the <code>92 KB</code> weight lace.
+      </p>
+    </details>
+
+    <details class="attic-box">
+      <summary>Why the Full Stack Matters (Voice Lace + Tokenizer + n-gram + Verified Ledger — Never a "Digital Twin")</summary>
+      <ul>
+        <li><strong>Plato's Lace (`92 KB` INT4):</strong> Handles the <em>lossy</em> 4–8 bit style/cadence surface (popping flat clichés).</li>
+        <li><strong>Exact n-gram / Meredith Markov (`O(1)` disk):</strong> Recalls exact favorite idioms and recurring phrases with zero GPU VRAM.</li>
+        <li><strong>Verified Ledger (`ExecVL`, SQLite CAS + SHA-256):</strong> Stores exact dates, names, quotes, and diary entries with <code>0.0%</code> sycophantic drift and <code>24/24</code> tamper rejection.</li>
+        <li><strong>Paired Tokenizer (Flat vs Quotient):</strong> Factors predictable case/structure out of the vocab so more real meaning fits inside every context window.</li>
+        <li><strong>Honest Epistemic Boundary:</strong> Even all four together are <strong>never a "digital twin"</strong> — any dataset has a hard Shannon fuzz floor <code>d &lt;= log2(N / 12.5)</code>. Ancient figures are echoes through witness translations; a personal diary is a lossy mirror with exact fact lookup.</li>
+      </ul>
+    </details>
+
+    <details class="attic-box">
+      <summary>How to Break It &amp; Remake It (Stress Tests + Hard-Math / Linguist Repositories)</summary>
+      <p class="muted">Try to break every primitive yourself before shipping a product:</p>
+      <ol>
+        <li><strong>Break the Lace:</strong> Push <code>alpha &gt; 2.8</code> or drop spherical norm conservation -&gt; watch coherence collapse (why norm conservation in Exp 10 closed CB4's <code>0/12</code> failure).</li>
+        <li><strong>Break the Fuzz Horizon:</strong> Split a 40-entry survey past <code>d = 2</code> (4 leaves) -&gt; leaves drop below 12 samples and turn into statistical mirage.</li>
+        <li><strong>Break the Collar:</strong> Replace the local <code>2.125 KB</code> Procrustes bridge with a global Ridge projection -&gt; live steering crashes back to <code>0/12</code>.</li>
+        <li><strong>Reproduce Offline:</strong> Run <code>python3 -B -m platos_marketplace.cli audit</code>, <code>python3 -B -W error -m unittest discover -s tests -v</code>, and <code>sha256sum --strict -c SHA256SUMS.txt</code>.</li>
+      </ol>
+      <p class="muted"><strong>Hard-Math &amp; Linguist Backing Repositories:</strong></p>
+      <ul>
+        <li><a href="https://github.com/Atlas3DSS/gutenbergs-slide-deck">Atlas3DSS/gutenbergs-slide-deck</a> — 27-voice pre-1925 global slide deck, `36/36` Anti-Vulcan (`att-7faaebf2`), `2.125 KB` teleport (`att-6ff712f3`), `100K × 13`-lang fuzz audit (`att-9086272b`).</li>
+        <li><a href="https://github.com/Atlas3DSS/platos-kaleidoscope">Atlas3DSS/platos-kaleidoscope</a> — 4-era constant-semantics witness bank (`~3000 BCE–1925 CE`, `7/11 PASS`, `4/11 FLOP`, `att-3aecfa91`).</li>
+        <li><a href="https://github.com/Atlas3DSS/gutenbergs-manifold">Atlas3DSS/gutenbergs-manifold</a> — Lossless Cowan-4 manifold tokenizer + honest `K1` / latency fail tests.</li>
+        <li><a href="https://github.com/Atlas3DSS/monkey-fleas">Atlas3DSS/monkey-fleas</a> — `223 KB` entropy-gated micromachines, `16.2×` MDL rent ROI, `REINFORCE-K` `0/3` FLOP.</li>
+        <li><a href="https://github.com/Atlas3DSS/quotient-manifold-bridges">Atlas3DSS/quotient-manifold-bridges</a> — Prose-stripped equations &amp; 9 hostile attack vectors (`A1`–`A9`).</li>
+        <li><a href="https://github.com/Atlas3DSS/frm-experiment-viewer">Atlas3DSS/frm-experiment-viewer</a> — Complete Experiments 1–11 Thesis Navigator.</li>
+        <li><a href="https://github.com/Atlas3DSS/atlas-anthro-bench">Atlas3DSS/atlas-anthro-bench</a> — Kaggle anthropology benchmark &amp; `ExecVL` `0.0%` anti-sycophancy verification.</li>
+      </ul>
+      <p class="mono muted">certifies_zero_unknowns: false · License: Apache-2.0 WITH Axiom-0 NO CLAUDE / NO ANTHROPIC Clause.</p>
+    </details>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

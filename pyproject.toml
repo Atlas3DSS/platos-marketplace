@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "platos-marketplace"
+version = "0.1.0"
+description = "Interactive UI/UX show-don't-tell marketplace and 4-8 bit primitive playground for Plato's Lace, Fleas, Tokenizers, Kaleidoscope, and Verified Ledgers."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+platos-marketplace = "platos_marketplace.cli:main"
