@@ -1,0 +1,69 @@
+{
+  "schema": "atlas_substrate_decomposition_map/v1",
+  "repo": "platos-marketplace",
+  "phase": "phase2_t1_to_t2",
+  "certifies_zero_unknowns": false,
+  "status": "ALREADY_MINIMAL_ATOMIC",
+  "hardware_measurement_context": "Linux x86_64, Python 3.12.3, CPU-only, pure stdlib (0 external runtime deps)",
+  "evidence_for_minimal_floor": {
+    "raw_py_loc": 462,
+    "py_files": 4,
+    "external_runtime_deps": 0,
+    "t0_exact_dup_funcs": 0,
+    "t1_alpha_dup_funcs": 0,
+    "cold_import_ms_median": 7.24,
+    "unittest_wall_s": 0.002,
+    "ui_runtime": "Static HTML/CSS/ES6 + static T0 JSON (docs/marketplace_data.json) + pre-rendered MP3 audio clips (0 CDN, 0 build step)",
+    "rationale": "All 3 data tables are already static T0 dicts/JSON, all 3 math/token functions are tiny pure-stdlib primitives (math + re only), CLI is 97 lines of stdlib, and import latency is already at the 7.2 ms Python stdlib floor. No genuine substrate pushdown exists without breaking scope or adding busywork."
+  },
+  "modules": [
+    {
+      "path": "platos_marketplace/__init__.py",
+      "substrate_tier": "T0_VL_EXACT",
+      "runtime_deps": ["stdlib"],
+      "functions": [],
+      "findings": ["ALREADY_MINIMAL_ATOMIC (18-line re-export)."]
+    },
+    {
+      "path": "platos_marketplace/primitives.py",
+      "substrate_tier": "T0_VL_EXACT",
+      "runtime_deps": ["stdlib (math, re)"],
+      "functions": [
+        {"name": "TLPQ_DIALS", "tier": "T0_VL_EXACT", "note": "static measured rank-knee table"},
+        {"name": "HARDWARE_AND_COST_SPECS", "tier": "T0_VL_EXACT", "note": "static C3 provenance & cost table"},
+        {"name": "GUARDRAILS", "tier": "T0_VL_EXACT", "note": "static GR-01..GR-06 empirical nogood table"},
+        {"name": "fuzz_horizon_depth", "tier": "T0_VL_EXACT", "note": "closed-form log2(N/leaf_floor) estimator"},
+        {"name": "entropy_gate_decision", "tier": "T0_VL_EXACT", "note": "1-bit Shannon entropy threshold gate"},
+        {"name": "compare_flat_vs_quotient_tokens", "tier": "T1_NGRAM_LUT", "note": "pure-stdlib illustrative case-quotient tokenizer"}
+      ],
+      "findings": ["ALREADY_MINIMAL_ATOMIC."]
+    },
+    {
+      "path": "platos_marketplace/cli.py",
+      "substrate_tier": "T2_LOW_LEVEL_KERNEL",
+      "runtime_deps": ["stdlib (argparse, http.server, json, pathlib)"],
+      "functions": [
+        {"name": "repo_root", "tier": "T0_VL_EXACT", "note": "path resolver"},
+        {"name": "cmd_serve", "tier": "T2_LOW_LEVEL_KERNEL", "note": "stdlib ThreadingHTTPServer static file server"},
+        {"name": "cmd_audit", "tier": "T0_VL_EXACT", "note": "docs/marketplace_data.json + MP3 integrity checker"},
+        {"name": "cmd_fuzz", "tier": "T0_VL_EXACT", "note": "CLI wrapper for fuzz_horizon_depth"},
+        {"name": "cmd_tokenize", "tier": "T1_NGRAM_LUT", "note": "CLI wrapper for compare_flat_vs_quotient_tokens"},
+        {"name": "main", "tier": "T2_LOW_LEVEL_KERNEL", "note": "stdlib argparse CLI entrypoint"}
+      ],
+      "findings": ["ALREADY_MINIMAL_ATOMIC (97 lines pure stdlib)."]
+    },
+    {
+      "path": "docs/index.html, docs/app.js, docs/styles.css, docs/marketplace_data.json",
+      "substrate_tier": "T0_VL_EXACT",
+      "runtime_deps": ["browser built-ins only (0 CDN, 0 build step)"],
+      "functions": [],
+      "findings": ["ALREADY_MINIMAL_ATOMIC."]
+    }
+  ],
+  "substrate_pushdowns": [],
+  "reusable_atomic_tools_identified": [
+    "platos_marketplace.primitives.fuzz_horizon_depth: pure-stdlib log2(N/leaf_floor) finite-sample fuzz-horizon bound",
+    "platos_marketplace.primitives.entropy_gate_decision: pure-stdlib 1-bit Shannon entropy wake gate",
+    "platos_marketplace.primitives.compare_flat_vs_quotient_tokens: pure-stdlib case-quotient token deduplication probe"
+  ]
+}
