@@ -673,7 +673,7 @@
       "title": "Unregularized Short-Corpus Overfit (6/12 Voices Overshot Base)",
       "receipt": "att-998711ef",
       "what_broke": "Training r=2 Fleas for 36 unregularized steps (lr=2.5e-3) caused 6/12 short texts to overshoot frozen base NLL (+0.016 to +0.111 nats).",
-      "designer_rule": "Lock training to <=20-28 regularized steps (lr=1.0e-3..1.2e-3, wd=0.05) + spherical norm conservation -> 36/36 wins across Qwen3.5-4B, Llama-3-3B, and Qwen2.5-7B (att-7faaebf2).",
+      "designer_rule": "Lock active weight/Flea training to <=4B base models under PVF-World safety policy (>=27B frozen) with Toggle-OFF=0.0 reversibility, <=20-28 regularized steps (lr=1.0e-3..1.2e-3, wd=0.05), and spherical norm conservation -> 36/36 diagonal wins across Qwen3.5-4B, Llama-3-3B, and historical prior Qwen2.5-7B evidence (att-7faaebf2; Qwen2.5-7B cited strictly as archived prior evidence, not an active training target).",
       "repo": "https://github.com/Atlas3DSS/gutenbergs-slide-deck"
     },
     {

@@ -106,9 +106,10 @@
       <div class="card">
         <h3>B. 1-Bit "Know When to Wake Up" Gate (<code>H(P_flea) &lt;= τ</code>)</h3>
         <p class="muted">A tiny <code>223 KB</code> local Flea handles predictable tokens at $0 and trips the red Wake LED only on surprise.</p>
-        <label class="muted">Surprise threshold τ = <strong id="tau-val">1.5</strong> bits (measured <code>enwik8</code> gate)</label>
+        <label class="muted">Surprise threshold τ = <strong id="tau-val">1.5</strong> bits (KPIs above from measured <code>enwik8</code> gate at τ∈{0.5,1.0,1.5,2.0}; τ=2.5 extrapolated)</label>
         <input type="range" id="tau-slider" min="0.5" max="2.5" step="0.5" value="1.5" />
         <div class="kpi-row" id="gate-kpis"></div>
+        <p class="muted" style="font-size:0.85em;margin:6px 0 4px;"><strong>Illustrative synthetic token stream</strong> (hand-crafted demo entropies below to visualize threshold flipping — not measured <code>enwik8</code> model outputs):</p>
         <div class="tok-stream" id="gate-stream"></div>
         <div class="product-box"><strong>Remake as:</strong> Battery-saving mobile autocomplete, smart API cost throttle (cut cloud LLM calls 23–41% automatically).</div>
       </div>

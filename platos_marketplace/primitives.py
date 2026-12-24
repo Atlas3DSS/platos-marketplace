@@ -7,7 +7,10 @@ import re
 from typing import Any
 
 
-# Measured Qwen3.5-4B TLPQ rank-knee preset dials (att-998711ef / att-4dafad4d)
+# Measured Qwen3.5-4B TLPQ rank-knee preset dials (PVFT-GUTENBERGS-SLIDE-DECK-27GLOBAL-01, att-998711ef / att-4dafad4d)
+# Hardware: Tesla V100-PCIE-32GB (32 GiB VRAM, SM70, torch.float16, cudnn disabled); frozen Qwen/Qwen3.5-4B (~8.0 GB FP16 weights).
+# Settings: last 8 attention o_proj layers, INT4 grouped symmetric weights, batch_size=1, max_length=224, steps=36 AdamW (lr=2.5e-3, wd=0.01), study elapsed_s=551.8s.
+# Peak GPU VRAM and host RAM were not logged in the original V100 sweep.
 TLPQ_DIALS: dict[str, dict[str, Any]] = {
     "POCKET_R1": {
         "rank": 1,
@@ -15,6 +18,14 @@ TLPQ_DIALS: dict[str, dict[str, Any]] = {
         "size_kb": 66.02,
         "fit_s": 9.47,
         "mean_nll_gain": 0.03182,
+        "gpu": "Tesla V100-PCIE-32GB",
+        "dtype": "torch.float16",
+        "batch_size": 1,
+        "max_length": 224,
+        "train_steps": 36,
+        "base_weights_gb_nominal": 8.0,
+        "peak_vram_gb": "not_logged_in_original_run",
+        "peak_host_ram_gb": "not_logged_in_original_run",
         "use_case": "Ultra-light mobile / WebAssembly / IoT voice pack",
     },
     "BALANCED_KNEE_R2": {
@@ -23,7 +34,15 @@ TLPQ_DIALS: dict[str, dict[str, Any]] = {
         "size_kb": 92.03,
         "fit_s": 9.21,
         "mean_nll_gain": 0.04440,
-        "use_case": "Default sweet spot: 36/36 diagonal wins across 3 labs, smaller than 1 JPEG",
+        "gpu": "Tesla V100-PCIE-32GB",
+        "dtype": "torch.float16",
+        "batch_size": 1,
+        "max_length": 224,
+        "train_steps": 36,
+        "base_weights_gb_nominal": 8.0,
+        "peak_vram_gb": "not_logged_in_original_run",
+        "peak_host_ram_gb": "not_logged_in_original_run",
+        "use_case": "Default sweet spot: 36/36 diagonal wins across 3 labs (active policy <=4B), smaller than 1 JPEG",
     },
     "HIGH_FIDELITY_R4": {
         "rank": 4,
@@ -31,7 +50,75 @@ TLPQ_DIALS: dict[str, dict[str, Any]] = {
         "size_kb": 144.06,
         "fit_s": 9.25,
         "mean_nll_gain": 0.07249,
+        "gpu": "Tesla V100-PCIE-32GB",
+        "dtype": "torch.float16",
+        "batch_size": 1,
+        "max_length": 224,
+        "train_steps": 36,
+        "base_weights_gb_nominal": 8.0,
+        "peak_vram_gb": "not_logged_in_original_run",
+        "peak_host_ram_gb": "not_logged_in_original_run",
         "use_case": "Studio narration, dense author cadences, long-form character cartridges",
+    },
+}
+
+# Explicit hardware, footprint, and wall-time provenance for headline claims (C3 stratified layer cost)
+HARDWARE_AND_COST_SPECS: dict[str, dict[str, Any]] = {
+    "tlpq_dials": {
+        "study_id": "PVFT-GUTENBERGS-SLIDE-DECK-27GLOBAL-01",
+        "receipts": ["att-998711ef", "att-4dafad4d"],
+        "gpu": "Tesla V100-PCIE-32GB",
+        "dtype": "torch.float16",
+        "base_model": "Qwen/Qwen3.5-4B",
+        "base_weights_gb_nominal": 8.0,
+        "target_layers": "last 8 attention o_proj",
+        "batch_size": 1,
+        "max_length": 224,
+        "sweep_steps": 36,
+        "sweep_optimizer": "AdamW(lr=2.5e-3, wd=0.01)",
+        "regularized_rule": "<=20-28 steps, lr=1.0e-3..1.2e-3, wd=0.05, spherical norm conservation, <=4B active cap, Toggle-OFF=0.0",
+        "study_elapsed_s": 551.8,
+        "peak_vram_gb": "not_logged_in_original_run",
+        "peak_host_ram_gb": "not_logged_in_original_run",
+    },
+    "marketplace_generation_and_tts": {
+        "text_model": "Qwen/Qwen3.5-4B",
+        "text_gpu_shards": ["Tesla V100-PCIE-32GB", "Tesla V100-PCIE-32GB"],
+        "alpha_gen": 1.35,
+        "tts_model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+        "tts_gpu": "Tesla V100-PCIE-32GB",
+        "tts_dtype": "torch.float32",
+        "tts_seed": 20261220,
+        "tts_codec": "libmp3lame -qscale:a 5 (31 clips)",
+        "base_decode_and_tts_wall_s": "per-voice lace fit_s recorded in docs/marketplace_data.json (e.g., 6.58s Equiano); aggregate decode/TTS wall time and peak VRAM/RAM not persisted in marketplace_data.json",
+    },
+    "enwik8_entropy_gate": {
+        "source_repo": "https://github.com/Atlas3DSS/monkey-fleas",
+        "gpu": "NVIDIA GeForce RTX 3090 (24 GiB VRAM)",
+        "cpu_reference": "single-core AVX2 INT8 (~7 us/step for 380K Flea)",
+        "dataset": "enwik8 (65,536 held-out bytes, matched 3,600-step control)",
+        "flea_model": "380K params (223 KB INT4+zlib)",
+        "trunk_model": "2.07M params (1.16 MB INT4+zlib)",
+        "tau_1p5_solo_pct": 31.4,
+        "tau_1p5_wake_pct": 68.6,
+        "tau_1p5_delta_bpb": 0.015462,
+        "study_elapsed_s": 68.22,
+        "peak_vram_gb": "not_logged_in_original_run",
+        "peak_host_ram_gb": "not_logged_in_original_run",
+        "note": "docs/app.js GATE_SAMPLE_TOKENS are synthetic/illustrative demo entropies; GATE_TABLE tau=2.5 is extrapolated.",
+    },
+    "cross_model_teleport": {
+        "study_id": "PVFT-LOCAL-TANGENT-BULLION-TELEPORT-01",
+        "receipt": "att-6ff712f3",
+        "gpu": "Tesla V100-PCIE-32GB",
+        "core_int4_kb": 2.125,
+        "tangent_k": 64,
+        "zeroshot_acc_pct": 97.92,
+        "zeroshot_hits": "141/144 (12 directed pairs x 12 unseen authors)",
+        "study_elapsed_s": 199.41,
+        "verdict_summary": "2/3 PASS (LT1 PASS, LT2 PASS, LT3 INT4-lossless FLOP)",
+        "peak_vram_gb": "not_logged_in_original_run",
+        "peak_host_ram_gb": "not_logged_in_original_run",
     },
 }
 
@@ -58,7 +145,7 @@ GUARDRAILS: list[dict[str, Any]] = [
         "title": "Unregularized Short-Corpus Overfit (6/12 Voices Overshot Base)",
         "receipt": "att-998711ef",
         "what_broke": "Training r=2 Fleas for 36 unregularized steps (lr=2.5e-3) caused 6/12 short texts to overshoot frozen base NLL (+0.016 to +0.111 nats).",
-        "designer_rule": "Lock training to <=20-28 regularized steps (lr=1.0e-3..1.2e-3, wd=0.05) + spherical norm conservation -> 36/36 wins across Qwen3.5-4B, Llama-3-3B, and Qwen2.5-7B (att-7faaebf2).",
+        "designer_rule": "Lock active weight/Flea training to <=4B base models under PVF-World safety policy (>=27B frozen) with Toggle-OFF=0.0 reversibility, <=20-28 regularized steps (lr=1.0e-3..1.2e-3, wd=0.05), and spherical norm conservation -> 36/36 diagonal wins across Qwen3.5-4B, Llama-3-3B, and historical prior Qwen2.5-7B evidence (att-7faaebf2; Qwen2.5-7B cited strictly as archived prior evidence, not an active training target).",
         "repo": "https://github.com/Atlas3DSS/gutenbergs-slide-deck",
     },
     {
@@ -89,7 +176,7 @@ GUARDRAILS: list[dict[str, Any]] = [
 
 
 def fuzz_horizon_depth(n_samples: int, leaf_floor: float = 12.5) -> dict[str, Any]:
-    """Exact information-theoretic fuzz horizon from PVFT-FOUR-SPLIT-100K-13LANG-01 (att-9086272b)."""
+    """Empirical finite-sample fuzz-horizon estimate (leaf_floor=12.5, observed range ~12-15 samples) from PVFT-FOUR-SPLIT-100K-13LANG-01 (att-9086272b)."""
     n = max(1, int(n_samples))
     d_exact = max(0.0, math.log2(max(1.0, n / leaf_floor)))
     d_safe = int(math.floor(d_exact))

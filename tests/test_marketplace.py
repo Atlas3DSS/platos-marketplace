@@ -8,6 +8,7 @@ import unittest
 
 from platos_marketplace import (
     GUARDRAILS,
+    HARDWARE_AND_COST_SPECS,
     TLPQ_DIALS,
     compare_flat_vs_quotient_tokens,
     entropy_gate_decision,
@@ -75,6 +76,19 @@ class TestPlatosMarketplace(unittest.TestCase):
             txt = (ROOT / rel).read_text(encoding="utf-8")
             self.assertNotIn("/home/orwel", txt, f"Local path leaked in {rel}")
             self.assertNotIn("/mnt/", txt, f"Mount path leaked in {rel}")
+
+    def test_pvf_compliance_metadata_and_synthetic_demo_label(self) -> None:
+        for dial in TLPQ_DIALS.values():
+            self.assertEqual(dial["gpu"], "Tesla V100-PCIE-32GB")
+            self.assertIn("train_steps", dial)
+        for key in ("tlpq_dials", "marketplace_generation_and_tts", "enwik8_entropy_gate", "cross_model_teleport"):
+            self.assertIn(key, HARDWARE_AND_COST_SPECS)
+        gr03 = next(g for g in GUARDRAILS if g["id"] == "GR-03")
+        self.assertIn("<=4B", gr03["designer_rule"])
+        self.assertIn("Toggle-OFF=0.0", gr03["designer_rule"])
+        app_js = (ROOT / "docs" / "app.js").read_text(encoding="utf-8")
+        self.assertIn("GATE_SAMPLE_TOKENS_SYNTHETIC_DEMO", app_js)
+        self.assertIn("Synthetic/illustrative demo entropies", app_js)
 
 
 if __name__ == "__main__":

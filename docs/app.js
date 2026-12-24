@@ -8,7 +8,8 @@
     HIGH_FIDELITY_R4: { rank: 4, bits: "10", size_kb: 144.06, fit_s: 9.25, gain: 0.07249, note: "Studio narration & dense literary cadence" }
   };
 
-  // Measured enwik8 instantaneous Shannon-entropy gate H(P_flea) <= tau (monkey-fleas)
+  // Measured enwik8 instantaneous Shannon-entropy gate H(P_flea) <= tau (monkey-fleas; RTX 3090, 3,600 steps, 65,536 held-out bytes)
+  // Note: tau=0.5..2.0 are measured on enwik8; tau=2.5 is extrapolated.
   const GATE_TABLE = {
     "0.5": { solo: 15.7, wake: 84.3, delta_bpb: "+0.00039" },
     "1":   { solo: 23.0, wake: 77.0, delta_bpb: "+0.00497" },
@@ -17,7 +18,9 @@
     "2.5": { solo: 52.0, wake: 48.0, delta_bpb: "+0.05200 (extrap)" }
   };
 
-  const GATE_SAMPLE_TOKENS = [
+  // SYNTHETIC / ILLUSTRATIVE DEMO ENTROPIES ONLY (not measured enwik8 model outputs).
+  // Kept separate from GATE_TABLE so the interactive widget illustrates threshold flipping without conflating demo numbers with empirical logits.
+  const GATE_SAMPLE_TOKENS_SYNTHETIC_DEMO = [
     ["The", 0.42], ["130-year-old", 2.15], ["fish", 0.85], ["swam", 1.12], ["quietly", 1.38],
     ["beneath", 0.74], ["the", 0.18], ["Upper", 1.88], ["Missouri", 0.55], ["dams", 1.42],
     ["while", 0.48], ["cryogenic", 2.34], ["LOXSAT", 2.61], ["oxygen", 0.92], ["waited", 1.24],
@@ -185,7 +188,8 @@
     `;
     const st = document.getElementById("gate-stream");
     st.innerHTML = "";
-    GATE_SAMPLE_TOKENS.forEach(([w, h]) => {
+    st.appendChild(el("span", "muted", "Synthetic/illustrative demo entropies (not measured enwik8 logits): "));
+    GATE_SAMPLE_TOKENS_SYNTHETIC_DEMO.forEach(([w, h]) => {
       const wake = h > tau;
       const p = el("span", "tok-pill " + (wake ? "wake" : "cruise"), `${w} (${h.toFixed(1)}b·${wake ? "1" : "0"})`);
       st.appendChild(p);
